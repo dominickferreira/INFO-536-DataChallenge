@@ -1,11 +1,8 @@
 # Contributors
 # Wrangling: Aarush Narang
 # Summary: Manasvi Reddy Potla
-
-# Plot:
-
-# Checks:
-
+# Plot: Dominick Ferreira
+# Checks: Kayla Smith
 # Documentation: Yeji Jeon
 
 library(tidyverse)
@@ -17,9 +14,6 @@ gtd_clean <- gtd %>%
   filter(!is.na(iyear)) %>%
   select(iyear, region_txt, country_txt, attacktype1_txt, nkill, success) %>%
   mutate(decade = paste0(floor(iyear / 10) * 10, "s"))
-
-# ---- Role 2: Summary ----
-
 
 # ---- Role 2: Summary ----
 
@@ -47,3 +41,4 @@ attacks_plot <- ggplot(gtd_summary,
 attacks_plot
 
 # ---- Role 4: Checks ----
+# Done by Kayla
