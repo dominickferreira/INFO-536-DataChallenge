@@ -38,7 +38,7 @@ attacks_plot <- ggplot(gtd_summary,
   labs(x = "Year (Decade)", y = "Attacks (number)", colour = "Regions")+
   theme_light()
   
-attacks_plot
+attacks_plot # renders the plot
 
 # ---- Role 4: Checks ----
 # Done by Kayla
