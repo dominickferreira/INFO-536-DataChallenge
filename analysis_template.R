@@ -21,8 +21,8 @@ attacks_plot <- ggplot(gtd_summary,
                            group = region_txt, colour = region_txt)) + 
   geom_line() +                                                        
   labs(x = "Year (Decade)", y = "Attacks (number)", colour = "Regions")+
-  theme_light()
+  theme_light() 
   
-attacks_plot
+attacks_plot #renders the plot
 
 # ---- Role 4: Checks ----
