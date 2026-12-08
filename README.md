@@ -1,8 +1,10 @@
 # INFO 536 Data Challenge: Global Terrorism Database
 
-This repository is the starting point for the team data challenge in INFO 536: Data Science and Public Interest.
-The full instructions are in `GTD_Data_Challenge_Team_of_Five.qmd`, which is rendered to HTML in RStudio. The team
-fills in the sections below as the work is completed. Role 5 is responsible for this file.
+This repository presents a collaborative analysis of the Global
+Terrorism Database for INFO 536: Data Science and Public Interest.
+The project examines spatial and temporal patterns of terrorist
+attacks while demonstrating a collaborative and reproducible
+data science workflow using Git and GitHub.
 
 ## Owner and Roles
 
@@ -81,9 +83,14 @@ success values are excluded from their respective calculations.
 
 ### Visualization
 
-The visualization aims to illustrate temporal changes in the
-frequency of terrorist attacks across world regions and
-identify regional differences and shifts in attack frequency
+A multi-line chart is developed using `ggplot2` to visualize
+temporal changes in the number of terrorist attacks across
+world regions. The chart presents decades on the horizontal
+axis and the number of recorded attacks on the vertical axis,
+with each geographic region represented by a distinct colored
+line. The visualization, stored as `attacks_plot`, facilitates
+the identification and comparison of regional trends and
+changes in the geographical distribution of recorded attacks
 over time.
 
 ### Data Quality Assessment
@@ -91,3 +98,23 @@ over time.
 The data quality assessment will examine the percentage of
 missing fatality information across geographic regions and
 validate the basic requirements of the analytical workflow.
+
+## Interpretation
+
+The regional attack counts indicate substantial spatial and
+temporal variations in recorded terrorist activities, with
+the most pronounced increases in the Middle East and North
+Africa and South Asia between the 2000s and 2010s. The number
+of recorded attacks increased from 244 to 904 in the Middle
+East and North Africa and from 242 to 822 in South Asia during
+this period. The summary statistics indicate that Sub-Saharan
+Africa recorded the highest cumulative number of reported
+fatalities despite having substantially fewer attacks than
+these two regions. Attack success rates also varied across
+regions and decades, with South Asia experiencing a decline
+from 93.0% in the 2000s to 85.6% in the 2010s.
+
+However, regional differences in missing fatality information,
+particularly in Central America and the Caribbean, where
+27.4% of fatality observations are missing, may limit the
+comparability of reported fatality totals.
