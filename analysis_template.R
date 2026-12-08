@@ -37,5 +37,13 @@ gtd_summary <- gtd_clean %>%
 
 
 # ---- Role 3: Plot ----
+attacks_plot <- ggplot(gtd_summary,
+                       aes(x = decade, y = n_attacks,
+                           group = region_txt, colour = region_txt)) + 
+  geom_line() +                                                        
+  labs(x = "Year (Decade)", y = "Attacks (number)", colour = "Regions")+
+  theme_light()
+  
+attacks_plot
 
 # ---- Role 4: Checks ----
